@@ -5,14 +5,14 @@
     "email": "dev@cloudgate.dev"
   },
   "metadata": {
-    "description": "Cloudgate plugins for Claude — build and manage Cloudgate workflow-APIs.",
-    "version": "1.0.0"
+    "description": "Cloudgate tools for apps, workflows, data, support, payments and tenant administration over HTTP and OAuth.",
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "cloudgate-builder",
       "source": "./plugins/cloudgate-builder",
-      "description": "Build and manage Cloudgate workflow-APIs (controllers, actions, workflows) from Claude via the Cloudgate MCP, authenticated with OAuth."
+      "description": "Cloudgate tools for apps, workflows, data, support, payments and tenant administration over HTTP and OAuth."
     }
   ]
 }
