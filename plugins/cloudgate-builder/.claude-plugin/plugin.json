@@ -1,6 +1,6 @@
 {
   "name": "cloudgate-builder",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "description": "Build and manage Cloudgate workflow APIs using native streamable HTTP and OAuth, with the cloudgate-build skill.",
   "author": {
     "name": "Cloudgate Dev LLC",

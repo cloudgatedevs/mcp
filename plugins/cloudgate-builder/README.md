@@ -1,6 +1,6 @@
 # Cloudgate Builder
 
-Connects Codex or Claude to `https://api.cloudgate.dev/mcp/workflow` using native
+Connects Codex or Claude to `https://api.cloudgate.dev/mcp` using native
 streamable HTTP and OAuth, and includes the `cloudgate-build` skill.
 
 ## Requirements and setup

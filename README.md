@@ -9,7 +9,7 @@ Model Context Protocol over streamable HTTP and authenticates each user with OAu
 client that supports remote MCP servers can connect. This repo also packages the server as a
 ready-to-install **Claude plugin** for convenience.
 
-- **MCP server URL:** `https://api.cloudgate.dev/mcp/workflow`
+- **MCP server URL:** `https://api.cloudgate.dev/mcp`
 - **Registry:** listed in the [official MCP Registry](https://registry.modelcontextprotocol.io) as `dev.cloudgate/workflow`
 
 ## Connect
@@ -36,7 +36,7 @@ Add the remote server to `~/.codex/config.toml`:
 
 ```toml
 [mcp_servers.cloudgate]
-url = "https://api.cloudgate.dev/mcp/workflow"
+url = "https://api.cloudgate.dev/mcp"
 ```
 
 Then authenticate:
@@ -48,7 +48,7 @@ codex mcp login cloudgate
 ### Other MCP clients
 
 Any client that supports **remote (streamable HTTP) MCP servers** can connect directly to
-`https://api.cloudgate.dev/mcp/workflow` and complete the OAuth sign-in.
+`https://api.cloudgate.dev/mcp` and complete the OAuth sign-in.
 
 The packaged plugin uses native HTTP and requires a client with remote MCP OAuth support.
 It does not launch Node.js or `mcp-remote`. The previously unpinned bridge could update

@@ -11,7 +11,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://api.cloudgate.dev/mcp/workflow"
+      "url": "https://api.cloudgate.dev/mcp"
     }
   ]
 }
