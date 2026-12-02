@@ -1,8 +1,9 @@
 # Cloudgate MCP
 
-Build and manage **Cloudgate** workflow-APIs — controllers, actions, workflow graphs,
-and databases — from any MCP-compatible AI client, including **Claude**, **OpenAI Codex**,
-and others.
+Access the full **Cloudgate MCP tool catalog** from **Claude**, **OpenAI Codex**, and
+other MCP-compatible AI clients: workflows, apps, databases, files, testing, support,
+payments, security, and tenant administration. The platform catalog provides feature
+discovery, input schemas, and execution with the signed-in user's existing permissions.
 
 Cloudgate runs a hosted, remote MCP server at `api.cloudgate.dev`. It speaks the standard
 Model Context Protocol over streamable HTTP and authenticates each user with OAuth, so any
@@ -10,7 +11,7 @@ client that supports remote MCP servers can connect. This repo also packages the
 ready-to-install **Claude plugin** for convenience.
 
 - **MCP server URL:** `https://api.cloudgate.dev/mcp`
-- **Registry:** listed in the [official MCP Registry](https://registry.modelcontextprotocol.io) as `dev.cloudgate/workflow`
+- **Registry:** listed in the [official MCP Registry](https://registry.modelcontextprotocol.io) as `dev.cloudgate/workflow` (the existing registry identifier is retained for compatibility)
 
 ## Connect
 
@@ -65,8 +66,10 @@ are stored in this repository.
 
 The hosted server works on its own with any MCP client. This repo additionally ships the
 **cloudgate-builder** Claude plugin, which bundles the connection config plus a
-`cloudgate-build` skill — a playbook that guides the model through creating controllers,
-actions, workflow graphs, and databases correctly.
+`cloudgate-build` skill — guidance for choosing the relevant Cloudgate tools and
+building or managing resources with your account permissions. See the
+[plugin guide](plugins/cloudgate-builder/README.md) for capabilities and updating
+from workflow-only access.
 
 ```
 .claude-plugin/marketplace.json     # Claude marketplace manifest (lists the plugins)

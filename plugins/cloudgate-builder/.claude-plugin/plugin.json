@@ -1,7 +1,7 @@
 {
   "name": "cloudgate-builder",
-  "version": "1.4.1",
-  "description": "Build and manage Cloudgate workflow APIs using native streamable HTTP and OAuth, with the cloudgate-build skill.",
+  "version": "1.6.0",
+  "description": "Cloudgate tools for apps, workflows, data, support, payments and tenant administration over HTTP and OAuth.",
   "author": {
     "name": "Cloudgate Dev LLC",
     "email": "dev@cloudgate.dev"
@@ -10,6 +10,10 @@
     "cloudgate",
     "mcp",
     "workflow",
-    "api-builder"
+    "api-builder",
+    "databases",
+    "testing",
+    "observability",
+    "security"
   ]
 }
