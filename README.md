@@ -65,9 +65,9 @@ are stored in this repository.
 ## What's in this repo
 
 The hosted server works on its own with any MCP client. This repo additionally ships the
-**cloudgate-builder** Claude plugin, which bundles the connection config plus a
-`cloudgate-build` skill — guidance for choosing the relevant Cloudgate tools and
-building or managing resources with your account permissions. See the
+**cloudgate-builder** Claude plugin, which bundles the connection config plus ten
+skills: a general entry point and focused workflows for apps, APIs, agents, security,
+audit logs, testing, monitoring/alerts, support and technical docs. See the
 [plugin guide](plugins/cloudgate-builder/README.md) for capabilities and updating
 from workflow-only access.
 
@@ -77,7 +77,7 @@ plugins/cloudgate-builder/          # the Claude plugin
   .claude-plugin/plugin.json        # plugin manifest
   .mcp.json                         # MCP server connection (native remote HTTP)
   README.md                         # plugin readme
-  skills/cloudgate-build/SKILL.md   # the cloudgate-build skill
+  skills/*/SKILL.md                 # general entry point + nine focused skills
 server.json                         # MCP Registry metadata (dev.cloudgate/workflow)
 ```
 
