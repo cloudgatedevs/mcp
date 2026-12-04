@@ -13,6 +13,10 @@ ready-to-install **Claude plugin** for convenience.
 - **MCP server URL:** `https://api.cloudgate.dev/mcp`
 - **Registry:** listed in the [official MCP Registry](https://registry.modelcontextprotocol.io) as `dev.cloudgate/workflow` (the existing registry identifier is retained for compatibility)
 
+App-user SSO setup is available through the `sso` feature in the platform catalog
+and the Setting Up App SSO skill. This needs the corresponding Cloudgate server
+release; updating a plugin alone does not install backend operations.
+
 ## Connect
 
 ### Claude (Cowork / Desktop / Web)
@@ -77,7 +81,7 @@ plugins/cloudgate-builder/          # the Claude plugin
   .claude-plugin/plugin.json        # plugin manifest
   .mcp.json                         # MCP server connection (native remote HTTP)
   README.md                         # plugin readme
-  skills/*/SKILL.md                 # general entry point + nine focused skills
+  skills/*/SKILL.md                 # general entry point + ten focused skills
 server.json                         # MCP Registry metadata (dev.cloudgate/workflow)
 ```
 
